@@ -28,15 +28,22 @@ window.imgUrl=function(u){
 };
 /* 封面：https 下走 gcore（带同源兜底），http 本地调试保持同源 */
 (function(){
-  try{
-    if(location.protocol!=='https:'||!window.__IMG_BASE) return;
-    var im=document.getElementById('coverImg'); if(!im) return;
-    var b=window.__IMG_BASE+'images/';
-    im.onerror=function(){ this.onerror=null; this.removeAttribute('srcset');
-                           this.src='images/pep_cover_8a.webp'; };
-    im.src=b+'pep_cover_8a.webp';
-    im.setAttribute('srcset', b+'pep_cover_8a.webp 248w, '+b+'pep_cover_8a_2x.webp 496w');
-  }catch(e){}
+  function applyCover(){
+    try{
+      if(location.protocol!=='https:'||!window.__IMG_BASE) return;
+      var im=document.getElementById('coverImg'); if(!im) return;
+      var b=window.__IMG_BASE+'images/';
+      im.onerror=function(){ this.onerror=null; this.removeAttribute('srcset');
+                             this.src='images/pep_cover_8a.webp'; };
+      im.src=b+'pep_cover_8a.webp';
+      im.setAttribute('srcset', b+'pep_cover_8a.webp 248w, '+b+'pep_cover_8a_2x.webp 496w');
+    }catch(e){}
+  }
+  /* head 里执行时 img 还没解析出来，等 DOM 就绪再切 CDN */
+  if(document.readyState==='loading')
+    document.addEventListener('DOMContentLoaded', applyCover, {once:true});
+  else
+    applyCover();
 })();
 
 /* 图片 CDN 失败回退同源（捕获阶段，覆盖动态插入的 img） */
