@@ -2,14 +2,56 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="v20261208a">
+<meta name="build" content="v20261215cdn1">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f4f1e8">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2213%22%20fill%3D%22%232f5a44%22/%3E%3Cpath%20d%3D%22M32%2018v28%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M14%2017c6-2.6%2012-2.6%2018%200v29c-6-2.6-12-2.6-18%200V17z%22%20fill%3D%22%23fff%22%20opacity%3D%22.96%22/%3E%3Cpath%20d%3D%22M50%2017c-6-2.6-12-2.6-18%200v29c6-2.6%2012-2.6%2018%200V17z%22%20fill%3D%22%23fff%22%20opacity%3D%22.82%22/%3E%3Cpath%20d%3D%22M19%2024h8M19%2030h8M37%2024h8M37%2030h8%22%20stroke%3D%22%232f5a44%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.65%22/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2213%22%20fill%3D%22%232f5a44%22/%3E%3Cpath%20d%3D%22M32%2018v28%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M14%2017c6-2.6%2012-2.6%2018%200v29c-6-2.6-12-2.6-18%200V17z%22%20fill%3D%22%23fff%22%20opacity%3D%22.96%22/%3E%3Cpath%20d%3D%22M50%2017c-6-2.6-12-2.6-18%200v29c6-2.6%2012-2.6%2018%200V17z%22%20fill%3D%22%23fff%22%20opacity%3D%22.82%22/%3E%3Cpath%20d%3D%22M19%2024h8M19%2030h8M37%2024h8M37%2030h8%22%20stroke%3D%22%232f5a44%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.65%22/%3E%3C/svg%3E">
 <title>深圳八上历史 · 选择题题库</title>
 <link rel="dns-prefetch" href="//leovchen.github.io">
-<script src="data/meta.js?v=20261206h" defer></script>
+<script>
+/*__CDN_BOOT__*/
+window.__CDN_BASE='https://fastly.jsdelivr.net/gh/leovchen/sz8h-xzt@main/';
+window.__IMG_BASE='https://gcore.jsdelivr.net/gh/leovchen/sz8h-xzt@main/';
+window.__VDATA='20261215cdn1';
+window.cdnUrl=function(rel){
+  if(location.protocol==='https:' && window.__CDN_BASE && /^data\//.test(rel))
+    return window.__CDN_BASE+rel;
+  return rel;
+};
+window.imgUrl=function(u){
+  if(!u) return u;
+  if(/^data:|^https?:/.test(u)) return u;
+  if(location.protocol==='https:' && window.__IMG_BASE && /^images\//.test(u))
+    return window.__IMG_BASE+u;
+  return u;
+};
+/* 封面：https 下走 gcore（带同源兜底），http 本地调试保持同源 */
+(function(){
+  try{
+    if(location.protocol!=='https:'||!window.__IMG_BASE) return;
+    var im=document.getElementById('coverImg'); if(!im) return;
+    var b=window.__IMG_BASE+'images/';
+    im.onerror=function(){ this.onerror=null; this.removeAttribute('srcset');
+                           this.src='images/pep_cover_8a.webp'; };
+    im.src=b+'pep_cover_8a.webp';
+    im.setAttribute('srcset', b+'pep_cover_8a.webp 248w, '+b+'pep_cover_8a_2x.webp 496w');
+  }catch(e){}
+})();
+
+/* 图片 CDN 失败回退同源（捕获阶段，覆盖动态插入的 img） */
+document.addEventListener('error',function(e){
+  var t=e.target;
+  if(t && t.tagName==='IMG' && t.src && t.src.indexOf('gcore.jsdelivr')>=0){
+    var m=(t.getAttribute('src')||'').match(/(images\/[^?]+)/);
+    if(m){ t.removeAttribute('srcset'); t.src=m[1]; }
+  }
+},true);
+</script>
+<script>window.QMETA={"total":985,"papers":48,"points":64,"schools":12,"lessons":{"1":148,"3":72,"2":58,"4":148,"5":56,"6":46,"9":98,"8":44,"12":22,"14":8,"15":7,"16":9,"19":15,"18":11,"11":48,"13":16,"21":11,"10":78,"7":63,"17":5,"20":10,"22":12},"lessonNames":{"1":"鸦片战争","3":"太平天国运动","2":"第二次鸦片战争","4":"洋务运动和边疆危机","5":"甲午中日战争与列强瓜分中国狂潮","6":"戊戌变法","9":"辛亥革命","8":"中国同盟会","12":"中国共产党诞生","14":"毛泽东开辟井冈山道路","15":"中国工农红军长征与遵义会议","16":"从九一八事变到西安事变","19":"抗日战争的胜利","18":"全民族抗战中的正面战场和敌后战场","11":"五四运动","13":"国共合作与北伐战争","21":"人民解放战争的胜利","10":"帝制复辟与军阀割据","7":"义和团运动和八国联军侵华","17":"七七事变与全民族抗战","20":"国民党挑起内战","22":"探寻红色文化的历史基因"},"chunks":4,"exchunks":18,"schoolCount":{"罗湖区":111,"龙岗区":139,"宝安区":130,"福田区":121,"罗湖外语":23,"高级":137,"龙华区":122,"南山区":64,"深圳市":72,"光明区":32,"观澜第二":17,"部分学校联考":17},"pointCount":{"鸦片战争":54,"太平天国运动":50,"第二次鸦片战争":45,"洋务运动":80,"马关条约":28,"戊戌变法失败原因与影响":10,"戊戌变法":36,"革命志士与兴中会":22,"黄花岗起义":5,"列强侵略与中国社会性质变化":24,"甲午中日战争":17,"南京条约与战后变化":28,"义和团运动":15,"中国同盟会与三民主义":17,"近代民族工业发展":35,"收复新疆与边疆危机":25,"八国联军侵华与辛丑条约":48,"近代中国向西方学习的历程":27,"林则徐虎门销烟":15,"沙俄侵占北方领土":3,"天朝田亩制度与资政新篇":22,"火烧圆明园":10,"中法战争与台湾建省":8,"瓜分中国狂潮":11,"武昌起义":49,"中共二大与民主革命纲领":11,"辛亥革命的历史意义":17,"井冈山道路":7,"古田会议":2,"红军长征":6,"五四精神":29,"四一二政变与国民革命失败":8,"新文化运动":31,"中华民国成立与临时约法":32,"袁世凯复辟与北洋军阀":34,"五四运动":19,"京汉铁路工人大罢工":4,"三湾改编":1,"遵义会议":1,"中国共产党诞生":5,"国共合作与黄埔军校":4,"近代社会生活变化":13,"北伐战争":4,"西安事变":6,"抗战胜利的原因与意义":7,"正面战场与台儿庄战役":5,"抗日战争胜利":4,"三大战役":6,"九一八事变":1,"抗日民族统一战线正式形成":1,"重庆谈判":7,"近代教育与文化事业":12,"解放战争胜利原因":4,"淞沪会战":1,"两个战场的关系":4,"武汉会战与相持阶段":1,"中共七大":4,"南京大屠杀":2,"敌后战场与百团大战":1,"转战陕北与战略防御":2,"七七事变":1,"渡江战役与南京解放":1,"华北事变与一二九运动":2,"全面内战爆发":1},"cityCount":{"深圳":985}};</script>
+<script>window.QDICT={"p":["广东省深圳市罗湖区2022-2023学年八年级上学期期末历史试题","广东省深圳市罗湖区2022-2023学年八年级上学期期末历史试题_(1)","广东省深圳市龙岗区2022-2023学年八年级上学期期末历史试题","广东省深圳市宝安区12校联考2023-2024学年八年级上学期期中历史试题","广东省深圳市宝安区海湾中学2023-2024学年八年级上学期期中历史试题","广东省深圳市福田区莲花中学2023-2024学年八年级上学期期中历史试题","广东省深圳市罗湖外语学校初中部2023-2024学年八年级上学期期中历史试题","广东省深圳市高级中学2023-2024学年八年级上学期期中考试历史试题","广东省深圳市龙华区2023-2024学年八年级上学期期中历史试题","广东省深圳市南山区外国语学校（集团）滨海学校2023-2024学年部编版八年级上学期历史期末试卷","广东省深圳市龙岗区2023-2024学年八年级上学期期末历史试题","广东省深圳市福田区耀华实验学校2024-2025学年八年级9月月考历史试题","广东省深圳市龙岗区2024-2025学年部编版八年级历史上学期（10月）学情诊断+","广东省深圳市南山区2024-2025学年八年级上学期期中历史试题","广东省深圳市宝安区宝安中学2024-2025学年八年级上学期期中历史试题","广东省深圳市福田区2024-2025学年部编版八年级上学期期中历史试题","广东省深圳市高级中学2024-2025学年八年级上学期期中历史试题","广东省深圳市龙岗区宏扬学校2024-2025学年八年级上学期11月期中历史试题","广东省深圳福田外国语集团2024-2025学年八年级上学期期中历史试题","广东省深圳市宝安区2024--2025学年部编版八年级历史上学期期末考试题","广东省深圳市福田区2024-2025学年八年级上学期期末历史试题","广东省深圳市高级中学2024-2025学年八年级上学期期末历史试题","广东省深圳市高级中学2024-2025学年八年级上学期期末模拟历史试题","广东省深圳市龙华区2024-2025学年八年级上学期期末历史试题","广东省深圳市光明区2023—-2024学年八年级上学期1月期末道德与法治历史试题","广东省深圳市龙岗区十校联考2025-2026学年统编版八年级上学期10月月考历史试题","广东深圳市罗湖区2025-2026学年八年级上册历史期中试卷","广东省深圳中学2025-2026学年八年级上学期期中历史试卷","广东省深圳实验学校初中部2025-2026学年上学期期中考试八年级历史试卷","广东省深圳市宝安区2025-2026学年八年级上学期期中历史试题","广东省深圳市宝安区宝安中学集团2025-2026学年八年级上学期11月期中历史试题","广东省深圳市高级中学2025-2026学年八年级上学期期中考试历史试卷","广东省深圳市龙岗区华附联考2025-2026学年八年级上学期11月期中历史试题","广东省深圳市光明区2025-2026学年八年级上学期期末历史试题","广东省深圳市宝安区2025-2026学年八年级上学期历史期末试卷","广东深圳市龙岗区宏扬学校2026-2027学年八年级上学期10月阶段检测历史试题","广东省深圳市龙华区第二实验学校2026-2027学年八年级上学期历史阶段检测试卷","广东深圳市福田区外国语学校2026-2027学年八年级上学期10月期中考试历史试题","广东深圳市罗湖区2026-2027学年八年级上学期期中考试历史试题","广东深圳市观澜第二中学教育集团2026-2027学年八年级上学期期中考试历史试卷","广东深圳市高级中学2026-2027学年八年级上学期11月期中历史试题","广东深圳市龙岗区部分学校2026—2027学年八年级上学期期中诊断历史试卷","广东省深圳市南山区北京师范大学南山附属学校2026-2027学年八年级上学期11月期中历史试题","广东省深圳市福田区多校联考2026-2027学年八年级上学期11月期中历史试题","广东省深圳市罗湖区深圳中学2026-2027学年八年级上学期11月期中历史试题","广东省深圳市部分学校联考2026-2027学年八年级上学期11月期中历史试题","广东省深圳市龙华区第二实验学校2026-2027学年八年级上学期历史期中综合评价练习卷","广东省深圳市龙华区第二实验学校教育集团2026-2027学年八年级上学期11月期中历史试题"],"l":{"1":"鸦片战争","3":"太平天国运动","2":"第二次鸦片战争","4":"洋务运动和边疆危机","5":"甲午中日战争与列强瓜分中国狂潮","6":"戊戌变法","9":"辛亥革命","8":"中国同盟会","12":"中国共产党诞生","14":"毛泽东开辟井冈山道路","15":"中国工农红军长征与遵义会议","16":"从九一八事变到西安事变","19":"抗日战争的胜利","18":"全民族抗战中的正面战场和敌后战场","11":"五四运动","13":"国共合作与北伐战争","21":"人民解放战争的胜利","10":"帝制复辟与军阀割据","7":"义和团运动和八国联军侵华","17":"七七事变与全民族抗战","20":"国民党挑起内战","22":"探寻红色文化的历史基因"}};</script>
+<link rel="preconnect" href="https://fastly.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://gcore.jsdelivr.net" crossorigin>
 <script defer>
 /* 衬线可用性检测：SimSun 大字号会发毛，检测到只有它时降级为黑体 */
 (function(){
@@ -666,7 +708,7 @@ footer b{color:var(--ink2)}
       </div>
     </div>
     <div class="cw">
-      <img src="images/pep_cover_8a.webp" srcset="images/pep_cover_8a.webp 248w, images/pep_cover_8a_2x.webp 496w" sizes="(max-width:620px) 42px, 240px" width="248" height="350" alt="统编版《中国历史》八年级上册封面" style="width:100%;height:auto;aspect-ratio:248/350;object-fit:cover;border-radius:8px;display:block;box-shadow:0 6px 18px -8px rgba(60,50,35,.45)">
+      <img id="coverImg" src="images/pep_cover_8a.webp" srcset="images/pep_cover_8a.webp 248w, images/pep_cover_8a_2x.webp 496w" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='images/pep_cover_8a.webp'" sizes="(max-width:620px) 42px, 240px" width="248" height="350" alt="统编版《中国历史》八年级上册封面" style="width:100%;height:auto;aspect-ratio:248/350;object-fit:cover;border-radius:8px;display:block;box-shadow:0 6px 18px -8px rgba(60,50,35,.45)">
       <div class="cap"><b>统编版《中国历史》八年级上册</b><span>2024 年秋新教材 · 1002 道深圳真题</span></div>
     </div>
   </div>
@@ -891,8 +933,10 @@ const $=id=>document.getElementById(id);
 /* 图片路径兜底：无前缀自动补 images/，相对路径保持 */
 function imgSrc(p){
   if(!p)return '';
-  if(/^(images\/|https?:|data:)/.test(p))return p;
-  return 'images/'+p.split('/').pop();
+  var u;
+  if(/^(images\/|https?:|data:)/.test(p)) u=p;
+  else u='images/'+p.split('/').pop();
+  return (window.imgUrl)?imgUrl(u):u;
 }
 const esc=s=>(s==null?'':String(s)).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 const UN='unused'; const UNT=['','第一单元 中国开始沦为半殖民地半封建社会','第二单元 早期现代化的初步探索和民族危机加剧','第三单元 资产阶级民主革命与中华民国的建立','第四单元 新民主主义革命的兴起','第五单元 从国共合作到农村革命根据地的建立','第六单元 中华民族的抗日战争','第七单元 人民解放战争']; const UND=['','中国开始沦为半殖民地半封建社会（1—3课）','早期现代化的初步探索和民族危机加剧（4—7课）','资产阶级民主革命与中华民国的建立（8—10课）','新民主主义革命的兴起（11—12课）','从国共合作到农村革命根据地的建立（13—15课）','中华民族的抗日战争（16—19课）','人民解放战争（20—22课）']; 
@@ -965,33 +1009,42 @@ function unitOf(lesson){
   return l<=3?1:l<=7?2:l<=10?3:l<=12?4:l<=15?5:l<=19?6:7;
 }
 
-function loadScript(url){
+function loadScript(url,tries){
+  tries=tries||0;
   return new Promise((res,rej)=>{
     const sc=document.createElement('script');
-    sc.src=url;
+    /* 首次走境内 CDN，失败重试回退同源 */
+    sc.src=(tries===0 && window.cdnUrl)?cdnUrl(url.replace(/\?.*$/,'')):url;
     sc.onload=()=>res();
-    sc.onerror=()=>rej(new Error('load fail '+url));
+    sc.onerror=()=>{
+      if(tries<1){ loadScript(url,tries+1).then(res,rej); return; }
+      rej(new Error('load fail '+url));
+    };
     document.head.appendChild(sc);
   });
 }
 /* 用 fetch+Function 拉取并校验数据片：断网/网关 HTML 能给出可识别错误，
    而不是让浏览器报 "Unexpected token '<'"。普通脚本仍走 <script>。 */
-async function fetchJS(url,globalName){
+async function fetchJS(url,globalName,tries){
+  tries=tries||0;
+  const rel=url.replace(/\?.*$/,'');
+  const u=(tries===0 && window.cdnUrl)?cdnUrl(rel):url;
   try{
-    const r=await fetch(url,{cache:'force-cache'});
+    const r=await fetch(u,{cache:'force-cache'});
     if(!r.ok) throw new Error(r.status+' '+url);
     const t=await r.text();
     if(!t || /^\s*</.test(t)) throw new Error('bad payload '+url);
     (new Function(t))();
   }catch(e){
     if(window[globalName]) return;      // 已缓存过就当成功
+    if(tries<1) return fetchJS(url,globalName,tries+1);   // 回退同源
     throw e;
   }
 }
 /* 字典总是最先加载（10KB） */
 async function ensureDict(){
   if(DICT.p.length)return;
-  if(!window.QDICT){try{await loadScript('data/dict.js?v=20261206h');}catch(e){}}
+  /* dict 已内联，无需网络请求 */
   if(window.QDICT){DICT=window.QDICT;}
   applyDict();
 }
